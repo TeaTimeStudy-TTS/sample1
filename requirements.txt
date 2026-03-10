@@ -1,0 +1,6 @@
+pandas
+pymysql
+sqlalchemy
+python-dotenv
+urllib
+cryptography
