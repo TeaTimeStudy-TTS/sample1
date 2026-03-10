@@ -32,12 +32,14 @@
 # 테스트 구동
 
 # 구조
+```
 /
 L .env               # 환경변수 파일
 L .gitignore         # git 업로드시 생략될 파일 기술
 L news_lv2.py        # 파이썬 파일. 엔트리 포인트
 L readme.MD          # 프로젝트 설명 문서
 L requirements.txt   # 프로그램 구동시 필요한 패키지 목록
+```
 
 # 리뷰
    - impoet urllib or [v]import urllib.request
